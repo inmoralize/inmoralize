@@ -18,7 +18,7 @@
 
 ```cpp
 struct desync {
-    const char* focus[]  = { "low-level C++", "reverse engineering", "virtualization" };
+    const char* focus    = "low-level c++, RE, virtualization";
     const char* studying = "systems & network administration";
     const char* building = "entropy";
     const char* os       = "arch linux, btw";
@@ -66,17 +66,13 @@ struct desync {
 
 </div>
 
-> **DMA-Debugger** · remote memory debugger and analysis environment over PCIe DMA. LeechCore backend, PE/pattern/entropy scanners, snapshot diffing, Python scripting and an ImGui front end.
-
 ---
 
 ### ⟢ activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=inmoralize&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" width="49%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=inmoralize&bg_color=0d1117&color=a78bfa&line=7c3aed&point=e9d5ff&area=true&area_color=3b0764&hide_border=true" width="100%" />
+<img src="https://streak-stats.demolab.com?user=inmoralize&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" width="70%" />
 
 </div>
 
